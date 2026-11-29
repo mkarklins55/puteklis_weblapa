@@ -150,7 +150,7 @@ let list = [], current = -1, shuffleOn = false;
   });
 
 /* ---------- Populate <select> no visiem stiliem ---------- */
-[...new Set(songs.map(s=>s.style.split(',')[0].trim().toLowerCase()))].sort()
+[...new Set(songs.map(s=>s.style.split(/[,;]/, 1)[0].trim().toLowerCase()))].sort()
   .forEach(st => {const o=document.createElement('option');o.value=st;o.textContent=st;sel.appendChild(o);});
 
 /* ---------- Filtrēšana & renderēšana ---------- */
@@ -234,7 +234,7 @@ function playIndex(i){
   bar.style.display='flex';
   coverMini.src = song.image;
   trackTitle.textContent = song.title;
-  trackStyle.textContent = song.style.split(',')[0].trim();  /* rāda 1. stilu */
+  trackStyle.textContent = song.style.split(/[,;]/, 1)[0].trim();  /* rāda 1. stilu */
   playPauseBtn.textContent='⏸️';
   updateButtons();
 }

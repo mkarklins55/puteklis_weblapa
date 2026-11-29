@@ -1217,5 +1217,12 @@
         "lyrics": "lyrics/Что в глубине.txt",
         "image": "cover/Что в глубине.webp",
         "style": "Dark cinematic blues-rock with gothic atmosphere, slow-burning tempo, deep warm bass, restrained live drums, expressive slide guitar and warm overdriven electric guitar, Low smoky male baritone, weathered and slightly raspy, intimate narrative delivery, calm but increasingly intense, Sparse verses with lots of space, subtle ambient textures and distant guitar echoes, Gradual tension build, haunting melodic motifs, melancholic minor-key harmony, Long emotional guitar solo with wide bends, slow vibrato and sustained notes, no shredding, The arrangement should feel like a dark psychological journey: minimal at first, heavier and more dramatic in the middle, then spacious and almost weightless near the end, Organic analog sound, cinematic depth, nocturnal, mysterious, existential"
+    },
+    {
+        "title": "This World Needs You",
+        "audio": "music/This World Needs You.mp3",
+        "lyrics": "lyrics/This World Needs You.txt",
+        "image": "cover/This World Needs You.webp",
+        "style": "Dark Slavic ethno-folk; a high, light upper-register fragile female solo opens in distant unison, then female polyphonic chanting builds stacked hook harmonies; whispered male voice gives way to deep male ritual vocals, haunting whispers and dramatic crescendos, Melancholic cello carries haunting ancient melodies over tribal percussion, powerful cinematic drums, atmospheric analog synthesizers, deep pulsating sub-bass and experimental electronic textures, Immersive soundscape layers ancient pagan ritual textures with modern underground electronic music, moving through a slow-burning progression to a hypnotic, ecstatic climax and distant vocal fade; minor-key, 105 BPM organic downtempo pulse, mysterious, sensual, spiritual, melancholic and transcendental"
     }
 ]

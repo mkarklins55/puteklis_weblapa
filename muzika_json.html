@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', loadSongs);
 /* ---------- Populate select, kad dati gatavi ---------- */
 function populateSelect(){
   sel.innerHTML = '<option value="">-- Visi stili --</option>';
-  [...new Set(songs.map(s => s.style.split(',')[0].trim().toLowerCase()))]
+  [...new Set(songs.map(s => s.style.split(/[,;]/, 1)[0].trim().toLowerCase()))]
     .sort()
     .forEach(st => {
       const o = document.createElement('option');
@@ -205,7 +205,7 @@ function playIndex(i){
   bar.style.display = 'flex';
   coverMini.src = song.image;
   trackTitle.textContent = song.title;
-  trackStyle.textContent = song.style.split(',')[0].trim();
+  trackStyle.textContent = song.style.split(/[,;]/, 1)[0].trim();
   playPauseBtn.textContent = '⏸️';
   updateButtons();
 }
